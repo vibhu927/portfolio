@@ -15,20 +15,20 @@ export function CtaBanner() {
         <div className='rounded-[2rem] border-2 border-foreground overflow-hidden'>
           <div className='grain gradient-signature text-white p-10 md:p-16'>
             <h2 className='text-display font-extrabold leading-none' style={{ fontSize: 'clamp(2.5rem, 8vw, 6rem)' }}>
-              {cta.heading || 'Hiring a product-minded builder?'}
+              {cta.heading || 'Have a project in mind?'}
             </h2>
             <p className='mt-4 max-w-xl text-white/90 text-lg'>
-              {cta.description || "I'd rather chat than send another cold DM. Book a call, drop an email, or just say hi."}
+              {cta.description || "I take on a limited number of client projects at a time. Email vaibhavnarula47@gmail.com or call +91 7206142042 and tell me what you are building."}
             </p>
             <div className='mt-8 flex flex-wrap gap-3'>
               <Link
                 href='/contact'
                 className='inline-flex items-center gap-2 rounded-full bg-white text-foreground px-6 py-3.5 font-semibold hover:opacity-90 transition'
               >
-                <Mail size={16} /> {cta.buttonLabel || 'Get in touch'}
+                <Mail size={16} /> {cta.buttonLabel || 'Start a project'}
               </Link>
               <a
-                href='https://linkedin.com'
+                href='https://linkedin.com/in/vaibhavnarula47'
                 target='_blank'
                 rel='noreferrer'
                 className='inline-flex items-center gap-2 rounded-full border-2 border-white text-white px-6 py-3.5 font-semibold hover:bg-white hover:text-foreground transition'
@@ -36,7 +36,7 @@ export function CtaBanner() {
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg> LinkedIn
               </a>
               <a
-                href='https://github.com'
+                href='https://github.com/vibhu927'
                 target='_blank'
                 rel='noreferrer'
                 className='inline-flex items-center gap-2 rounded-full border-2 border-white text-white px-6 py-3.5 font-semibold hover:bg-white hover:text-foreground transition'
