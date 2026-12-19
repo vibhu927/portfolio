@@ -66,7 +66,7 @@ export default function Home() {
           <SectionReveal delay={200}>
             <p
               className='mt-8 max-w-2xl text-lg md:text-xl text-muted-foreground'
-              dangerouslySetInnerHTML={{ __html: hero.description || "I'm <strong>Vaibhav Narula</strong> — a software engineer with 4 years of experience building apps, websites, and AI automations for clients, including 9–10 months as a developer on <strong>Clubable</strong>, a UK-based app." }}
+              dangerouslySetInnerHTML={{ __html: hero.description || "I'm <strong>Vaibhav Narula</strong> — a software engineer with 4 years of experience building apps, websites, and AI automations for clients, including 9–10 months as a developer on <strong>Clubbable</strong>, a UK-based app." }}
             />
           </SectionReveal>
 

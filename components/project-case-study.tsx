@@ -77,7 +77,7 @@ export function ProjectCaseStudy({ project, related }: { project: Project; relat
         <div className={`relative aspect-[16/5] rounded-3xl overflow-hidden bg-gradient-to-br ${project.gradient} grain mb-10 border-2 border-foreground`}>
           <div className='absolute inset-0 flex items-center justify-center'>
             {project.image ? (
-              <img src={project.image} alt={project.title} className='max-h-[70%] max-w-[70%] object-contain' />
+              <img src={project.image} alt={project.title} className='max-h-[78%] max-w-[78%] rounded-3xl object-contain' />
             ) : (
               <span className='text-[12rem] md:text-[16rem] leading-none drop-shadow-xl'>{project.emoji}</span>
             )}
