@@ -7,7 +7,7 @@
       "line3": "not just",
       "line3italic": "code."
     },
-    "description": "I'm <strong>Vaibhav Narula</strong> — a software engineer with 4 years of experience building apps, websites, and AI automations for clients. Most recently, I spent 9–10 months as a developer on <strong>Clubable</strong>, a UK-based app. I help founders and businesses ship products that look sharp and work hard.",
+    "description": "I'm <strong>Vaibhav Narula</strong> — a software engineer with 4 years of experience building apps, websites, and AI automations for clients. Most recently, I spent 9–10 months as a developer on <strong>Clubbable</strong>, a UK-based app. I help founders and businesses ship products that look sharp and work hard.",
     "cta": {
       "primary": {
         "label": "Start a project",
@@ -31,7 +31,7 @@
     },
     "stat2": {
       "value": "9–10",
-      "label": "months building Clubable (UK app)"
+      "label": "months building Clubbable (UK app)"
     },
     "stat3": {
       "value": ".NET",
@@ -45,18 +45,19 @@
   },
   "projects": [
     {
-      "slug": "clubable",
-      "emoji": "🇬🇧",
-      "image": "",
-      "title": "Clubable",
-      "description": "UK-based app — I worked as a developer on Clubable for 9–10 months, building product features as part of the team behind it.",
-      "overview": "Clubable is a UK-based app. I worked on it as a developer for 9–10 months. A fuller write-up — screenshots, my exact responsibilities, and outcomes — is available on request.",
+      "slug": "clubbable",
+      "emoji": "",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/66/98/0a6698d1-8222-1cb4-daa2-18aee2be7a01/AppIcons-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "title": "Clubbable",
+      "description": "London VIP nightlife app for guest lists, table bookings and promoters, live in global cities — I worked as a developer on Clubbable for 9–10 months, building product features as part of the team behind it.",
+      "overview": "Clubbable is a London VIP nightlife app for guest lists, table bookings and promoters, live in global cities. I worked on it as a developer for 9–10 months, building product features as part of the team behind a real consumer product. A fuller write-up — my exact responsibilities and outcomes — is available on request.",
       "role": "Developer · 9–10 months",
       "tags": [
         "Client work",
-        "UK-based app"
+        "VIP nightlife app",
+        "London · global cities"
       ],
-      "gradient": "from-violet to-hotpink",
+      "gradient": "from-black to-black",
       "dotColor": "bg-violet",
       "category": "Client app",
       "liveUrl": "",
@@ -541,7 +542,7 @@
     },
     "bio": [
       "I'm Vaibhav — a software engineer with 4 years of experience across the .NET and JavaScript worlds, shipping React and Next.js frontends onto .NET Core and Azure backends, with MERN/MEAN work along the way.",
-      "For 9–10 months I worked as a developer on <strong>Clubable</strong>, a UK-based app — real product, real users, real deadlines. Alongside client work I have built four AI tools solo, which taught me the hard part is rarely the code: it is scoping, sequencing, and knowing what <em>not</em> to build.",
+      "For 9–10 months I worked as a developer on <strong>Clubbable</strong>, a UK-based app — real product, real users, real deadlines. Alongside client work I have built four AI tools solo, which taught me the hard part is rarely the code: it is scoping, sequencing, and knowing what <em>not</em> to build.",
       "Now I help founders and businesses build apps and websites, redesign products that undersell them, automate repetitive work, and sharpen their branding. If you need a builder who thinks like a product person, that is exactly the seat I sit in."
     ],
     "timeline": [

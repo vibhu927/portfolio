@@ -29,7 +29,7 @@ export default function AboutPage() {
       <SectionReveal delay={100}>
         <div className='mt-10 space-y-6 text-lg leading-relaxed text-foreground/85 max-w-2xl'>
           {(bio.length ? bio : [
-            "I'm Vaibhav — a software engineer with 4 years of experience across the .NET and JavaScript worlds, including 9–10 months as a developer on Clubable, a UK-based app.",
+            "I'm Vaibhav — a software engineer with 4 years of experience across the .NET and JavaScript worlds, including 9–10 months as a developer on Clubbable, a UK-based app.",
             "Alongside client work I have built four AI tools solo, learning that the hard part is scoping and sequencing, not just code.",
             "Now I help founders and businesses build apps and websites, redesign products, automate repetitive work, and sharpen branding."
           ]).map((p: string, i: number) => (

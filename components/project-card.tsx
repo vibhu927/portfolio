@@ -18,7 +18,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
       <div className={`relative aspect-[16/10] bg-gradient-to-br ${project.gradient} grain overflow-hidden`}>
         <div className='absolute inset-0 flex items-center justify-center'>
           {project.image ? (
-            <img src={project.image} alt={project.title} className='max-h-[70%] max-w-[70%] object-contain transition-transform duration-500 group-hover:scale-110' />
+            <img src={project.image} alt={project.title} className='max-h-[78%] max-w-[78%] rounded-3xl object-contain transition-transform duration-500 group-hover:scale-110' />
           ) : (
             <span className='text-[9rem] md:text-[11rem] leading-none drop-shadow-xl transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-6'>
               {project.emoji}

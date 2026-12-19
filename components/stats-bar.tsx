@@ -72,7 +72,7 @@ export function StatsBar() {
         </div>
         <div className='rounded-3xl p-6 border-2 border-foreground bg-tangerine text-foreground'>
           <CountUp value={stats.stat2?.value || '9–10'} />
-          <p className='mt-3 text-sm font-medium'>{stats.stat2?.label || 'months building Clubable (UK app)'}</p>
+          <p className='mt-3 text-sm font-medium'>{stats.stat2?.label || 'months building Clubbable (UK app)'}</p>
         </div>
         <div className='rounded-3xl p-6 border-2 border-foreground bg-card'>
           <p className='text-display font-extrabold text-5xl leading-none'>{stats.stat3?.value || '.NET'}</p>
