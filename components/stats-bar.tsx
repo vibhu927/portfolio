@@ -63,16 +63,16 @@ export function StatsBar() {
         <div className='col-span-2 rounded-3xl p-6 md:p-8 gradient-signature grain text-white border-2 border-foreground'>
           <p className='text-xs font-semibold uppercase tracking-widest opacity-80'>Currently</p>
           <p className='text-display text-2xl md:text-3xl font-bold mt-2 leading-tight'>
-            {stats.currently || 'Shipping AI tools while I earn the PM stripes.'}
+            {stats.currently || 'Taking on a limited number of client projects — apps, websites, redesigns, and automation.'}
           </p>
         </div>
         <div className='rounded-3xl p-6 border-2 border-foreground bg-card'>
-          <CountUp value={stats.stat1?.value || '3+'} />
-          <p className='mt-3 text-sm font-medium'>{stats.stat1?.label || 'years shipping full-stack'}</p>
+          <CountUp value={stats.stat1?.value || '4'} />
+          <p className='mt-3 text-sm font-medium'>{stats.stat1?.label || 'years as a software engineer'}</p>
         </div>
         <div className='rounded-3xl p-6 border-2 border-foreground bg-tangerine text-foreground'>
-          <CountUp value={stats.stat2?.value || '4'} />
-          <p className='mt-3 text-sm font-medium'>{stats.stat2?.label || 'AI tools built solo'}</p>
+          <CountUp value={stats.stat2?.value || '9–10'} />
+          <p className='mt-3 text-sm font-medium'>{stats.stat2?.label || 'months building Clubable (UK app)'}</p>
         </div>
         <div className='rounded-3xl p-6 border-2 border-foreground bg-card'>
           <p className='text-display font-extrabold text-5xl leading-none'>{stats.stat3?.value || '.NET'}</p>

@@ -1,37 +1,37 @@
 {
   "hero": {
-    "sticker": "✨ Building AI products end-to-end",
+    "sticker": "🚀 Available for select client projects",
     "heading": {
       "line1": "Engineer who",
       "line2gradient": "ships product,",
       "line3": "not just",
       "line3italic": "code."
     },
-    "description": "I'm <strong>Vaibhav Narula</strong> — a senior .NET / React engineer with 3+ years of full-stack chops, quietly building an AI tools portfolio, pairing full-stack execution with the discovery, scoping, and sequencing that turns ideas into shipped products.",
+    "description": "I'm <strong>Vaibhav Narula</strong> — a software engineer with 4 years of experience building apps, websites, and AI automations for clients. Most recently, I spent 9–10 months as a developer on <strong>Clubable</strong>, a UK-based app. I help founders and businesses ship products that look sharp and work hard.",
     "cta": {
       "primary": {
+        "label": "Start a project",
+        "href": "/contact"
+      },
+      "secondary": {
         "label": "View case studies",
         "href": "/projects"
       },
-      "secondary": {
-        "label": "See the résumé",
-        "href": "/resume"
-      },
       "tertiary": {
-        "label": "Say hi →",
-        "href": "/contact"
+        "label": "See services ↓",
+        "href": "/#services"
       }
     }
   },
   "stats": {
-    "currently": "Shipping AI tools while growing into the product decisions behind them.",
+    "currently": "Taking on a limited number of client projects — apps, websites, redesigns, and automation.",
     "stat1": {
-      "value": "3+",
-      "label": "years shipping full-stack"
+      "value": "4",
+      "label": "years as a software engineer"
     },
     "stat2": {
-      "value": "4",
-      "label": "AI tools built solo"
+      "value": "9–10",
+      "label": "months building Clubable (UK app)"
     },
     "stat3": {
       "value": ".NET",
@@ -44,6 +44,36 @@
     "stat5": "Currently playing with Claude Code, Cursor, UIPath, Opal, Pomelli, Ollama."
   },
   "projects": [
+    {
+      "slug": "clubable",
+      "emoji": "🇬🇧",
+      "image": "",
+      "title": "Clubable",
+      "description": "UK-based app — I worked as a developer on Clubable for 9–10 months, building product features as part of the team behind it.",
+      "overview": "Clubable is a UK-based app. I worked on it as a developer for 9–10 months. A fuller write-up — screenshots, my exact responsibilities, and outcomes — is available on request.",
+      "role": "Developer · 9–10 months",
+      "tags": [
+        "Client work",
+        "UK-based app"
+      ],
+      "gradient": "from-violet to-hotpink",
+      "dotColor": "bg-violet",
+      "category": "Client app",
+      "liveUrl": "",
+      "whoFor": [
+        "Founders who need a developer who has shipped inside a real product team",
+        "Businesses building or improving a customer-facing app"
+      ],
+      "modules": [],
+      "workflow": [],
+      "problemPoints": [],
+      "decisionPoints": [],
+      "outcomePoints": [],
+      "next": [],
+      "problem": "",
+      "keyDecisions": "",
+      "outcome": ""
+    },
     {
       "slug": "beyond-os",
       "emoji": "",
@@ -499,20 +529,20 @@
     }
   ],
   "cta": {
-    "heading": "Hiring a product-minded builder?",
-    "description": "I'd rather chat than send another cold DM. Book a call, drop an email, or just say hi.",
-    "buttonLabel": "Get in touch"
+    "heading": "Have a project in mind?",
+    "description": "I take on a limited number of client projects at a time so each one gets proper attention. Tell me what you are building — or what is not working — and I will reply with honest next steps. Email vaibhavnarula47@gmail.com or call +91 7206142042.",
+    "buttonLabel": "Start a project"
   },
   "about": {
     "heading": {
       "line1": "Engineer by trade.",
-      "line2gradient": "Product person",
-      "line3italic": "obsession."
+      "line2gradient": "Builder for hire",
+      "line3italic": "by choice."
     },
     "bio": [
-      "I'm Vaibhav — senior software engineer with 3+ years of full-stack experience across the .NET and JavaScript worlds. I've spent most of that time in the enterprise trenches, shipping React and Next.js frontends onto .NET Core and Azure backends, and picking up MERN/MEAN work along the way.",
-      "Somewhere in the last 18 months, my curiosity outgrew the ticket queue. I started building AI tools for myself on nights and weekends — four of them, so far — and each one taught me that the hard part was never the code. It was scoping, sequencing, and knowing what <em>not</em> to build.",
-      "That's the muscle I want to grow next. I'm spending more time where the code meets the user — not because engineering bored me, but because the most interesting decisions in AI products live one layer up: what to build, for whom, with what tradeoffs, at what pace. That's the room I'm earning a seat in."
+      "I'm Vaibhav — a software engineer with 4 years of experience across the .NET and JavaScript worlds, shipping React and Next.js frontends onto .NET Core and Azure backends, with MERN/MEAN work along the way.",
+      "For 9–10 months I worked as a developer on <strong>Clubable</strong>, a UK-based app — real product, real users, real deadlines. Alongside client work I have built four AI tools solo, which taught me the hard part is rarely the code: it is scoping, sequencing, and knowing what <em>not</em> to build.",
+      "Now I help founders and businesses build apps and websites, redesign products that undersell them, automate repetitive work, and sharpen their branding. If you need a builder who thinks like a product person, that is exactly the seat I sit in."
     ],
     "timeline": [
       {
@@ -545,8 +575,8 @@
       },
       {
         "year": "2026",
-        "title": "Betting on product-led engineering",
-        "description": "Widening my lane from 'how to build' to 'what to build, for whom, and why now' — where engineering context, AI intuition, and product judgment overlap. It's where the interesting decisions get made.",
+        "title": "Building for clients",
+        "description": "Taking on select client projects — apps, websites, redesigns, automation, and branding — for founders and businesses worldwide.",
         "colorClass": "bg-lime",
         "dotClass": "bg-lime"
       }
@@ -591,7 +621,7 @@
   "resume": {
     "name": "Vaibhav Narula",
     "subtitle": "Senior Software Engineer · Product-minded builder",
-    "contact": "vbnarula78@gmail.com · linkedin.com/in/vaibhavnarula47 · github.com/vibhu927",
+    "contact": "vaibhavnarula47@gmail.com · +91 7206142042 · linkedin.com/in/vaibhavnarula47 · github.com/vibhu927",
     "summary": "Senior full-stack engineer with 3+ years shipping .NET / React / Next.js products in production. Self-initiated builder of four AI tools. Certified in Product Management and Cloud Architecture. I pair a builder's bias for shipping with the discovery and scoping judgment that makes products worth building.",
     "experience": [
       {
@@ -650,12 +680,12 @@
       "line1": "Let's make",
       "line2gradient": "something ship."
     },
-    "description": "Open to product-led engineering opportunities, interesting collaborations, and honest coffee chats about the messy middle of building AI products.",
+    "description": "Tell me what you are building, redesigning, or automating. I take on a limited number of projects at a time and reply personally — usually with a few honest ideas before we ever talk money.",
     "cards": {
       "email": {
         "label": "Email",
-        "value": "vbnarula78@gmail.com",
-        "href": "mailto:vbnarula78@gmail.com",
+        "value": "vaibhavnarula47@gmail.com",
+        "href": "mailto:vaibhavnarula47@gmail.com",
         "color": "bg-tangerine"
       },
       "linkedin": {
@@ -704,6 +734,28 @@
     {
       "href": "/contact",
       "label": "Contact"
+    }
+  ],
+  "services": [
+    {
+      "title": "Build apps & websites",
+      "description": "New product, MVP, or business website — scoped tightly, built end-to-end, and shipped demo-ready.",
+      "icon": "📱"
+    },
+    {
+      "title": "Redesign what exists",
+      "description": "Your app or website works, but undersells you. I modernise the experience so you look like the competitor customers choose.",
+      "icon": "✨"
+    },
+    {
+      "title": "Automation & AI workflows",
+      "description": "Repetitive daily work — follow-ups, reporting, content, lead handling — turned into systems that run themselves.",
+      "icon": "🤖"
+    },
+    {
+      "title": "Branding & graphics",
+      "description": "Visual identity and graphics for your app or brand, so the product and the pitch finally match.",
+      "icon": "🎨"
     }
   ]
 }
