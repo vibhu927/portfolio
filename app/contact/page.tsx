@@ -17,7 +17,7 @@ export default function ContactPage() {
           {contact.heading?.line1 || "Let's make"}<br /><span className='gradient-text-signature'>{contact.heading?.line2gradient || 'something ship.'}</span>
         </h1>
         <p className='mt-4 max-w-2xl text-lg text-muted-foreground'>
-          {contact.description || 'Open to AI Product Management roles, interesting collaborations, and honest coffee chats about the messy middle of building AI products.'}
+          {contact.description || 'Tell me what you are building, redesigning, or automating. I take on a limited number of projects at a time and reply personally.'}
         </p>
       </SectionReveal>
 

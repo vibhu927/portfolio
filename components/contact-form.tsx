@@ -7,9 +7,9 @@ export function ContactForm() {
   const content = useContent();
   const cards = content.contact?.cards || {};
 
-  const emailCard = cards.email || { label: 'Email', value: 'vbnarula78@gmail.com', href: 'mailto:vbnarula78@gmail.com', color: 'bg-tangerine' };
-  const linkedinCard = cards.linkedin || { label: 'LinkedIn', value: '/in/vaibhav', href: 'https://linkedin.com', color: 'bg-cyan' };
-  const githubCard = cards.github || { label: 'GitHub', value: '@vaibhav', href: 'https://github.com', color: 'bg-lime' };
+  const emailCard = cards.email || { label: 'Email', value: 'vaibhavnarula47@gmail.com', href: 'mailto:vaibhavnarula47@gmail.com', color: 'bg-tangerine' };
+  const linkedinCard = cards.linkedin || { label: 'LinkedIn', value: '/in/vaibhavnarula47', href: 'https://linkedin.com/in/vaibhavnarula47', color: 'bg-cyan' };
+  const githubCard = cards.github || { label: 'GitHub', value: '@vibhu927', href: 'https://github.com/vibhu927', color: 'bg-lime' };
   const phoneCard = cards.phone || { label: 'Phone', value: '+91 7206142042', href: 'tel:+917206142042', color: 'bg-hotpink' };
 
   return (

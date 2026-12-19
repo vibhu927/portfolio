@@ -119,7 +119,7 @@ export const timeline: TimelineEvent[] = [
   { year: "2023", title: "Went full-stack + cloud", description: "Owned end-to-end features across React, Next.js, and Azure. Got the Cloud Computing Architecture cert. Started asking 'why are we building this?' more often than 'how do we build this?'.", colorClass: "bg-hotpink", dotClass: "bg-hotpink" },
   { year: "2024", title: "The AI switch flipped", description: "Fell hard for the modern AI stack — Claude Code, n8n, ComfyUI, Ollama, ElevenLabs. Realized my engineering superpower isn't code, it's shipping the thing end-to-end while everyone else prototypes.", colorClass: "bg-tangerine", dotClass: "bg-tangerine" },
   { year: "2025", title: "Built 4 AI tools solo", description: "LinkedIn Automator, Idea Curator, Leads Finder, Agentic Workflow Summarizer — all self-initiated, all documented as case studies. Earned the PM certification along the way.", colorClass: "bg-cyan", dotClass: "bg-cyan" },
-  { year: "2026", title: "Making the pivot official", description: "Actively pursuing AI Product Management roles. I want to sit where engineering context, AI intuition, and product judgment overlap — because that's where the interesting decisions get made.", colorClass: "bg-lime", dotClass: "bg-lime" },
+  { year: "2026", title: "Building for clients", description: "Taking on select client projects — apps, websites, redesigns, automation, and branding — for founders and businesses worldwide.", colorClass: "bg-lime", dotClass: "bg-lime" },
 ];
 
 export const skillCategories: SkillCategory[] = [

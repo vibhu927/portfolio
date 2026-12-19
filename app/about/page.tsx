@@ -21,17 +21,17 @@ export default function AboutPage() {
         <Sticker>👋 About</Sticker>
         <h1 className='text-display mt-4 font-extrabold leading-[0.95]' style={{ fontSize: 'clamp(2.5rem, 8vw, 6rem)' }}>
           {heading.line1 || 'Engineer by trade.'}<br />
-          <span className='gradient-text-signature'>{heading.line2gradient || 'Product person'}</span> by{' '}
-          <span className='italic font-[family-name:var(--font-serif)]'>{heading.line3italic || 'obsession.'}</span>
+          <span className='gradient-text-signature'>{heading.line2gradient || 'Builder for hire'}</span> by{' '}
+          <span className='italic font-[family-name:var(--font-serif)]'>{heading.line3italic || 'choice.'}</span>
         </h1>
       </SectionReveal>
 
       <SectionReveal delay={100}>
         <div className='mt-10 space-y-6 text-lg leading-relaxed text-foreground/85 max-w-2xl'>
           {(bio.length ? bio : [
-            "I'm Vaibhav — senior software engineer with 3+ years of full-stack experience across the .NET and JavaScript worlds.",
-            "Somewhere in the last 18 months, my curiosity outgrew the ticket queue. I started building AI tools for myself on nights and weekends.",
-            "That's the muscle I want to grow next. I'm pivoting into <strong>AI Product Management</strong>."
+            "I'm Vaibhav — a software engineer with 4 years of experience across the .NET and JavaScript worlds, including 9–10 months as a developer on Clubable, a UK-based app.",
+            "Alongside client work I have built four AI tools solo, learning that the hard part is scoping and sequencing, not just code.",
+            "Now I help founders and businesses build apps and websites, redesign products, automate repetitive work, and sharpen branding."
           ]).map((p: string, i: number) => (
             <p key={i} dangerouslySetInnerHTML={{ __html: p }} />
           ))}
